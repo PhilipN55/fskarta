@@ -1,0 +1,18 @@
+{
+    "game": "FS25",
+    "latitude": 59.92340953894306,
+    "longitude": 17.519588470458988,
+    "country": "Sweden",
+    "size": 4096,
+    "output_size": null,
+    "rotation": 0,
+    "dtm_provider": "ArcticDEM",
+    "custom_osm": false,
+    "custom_dem": false,
+    "is_public": false,
+    "date": "2025-10-06",
+    "time": "14:57:25",
+    "version": "2.7.0",
+    "completed": true,
+    "error": null
+}

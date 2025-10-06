@@ -1,0 +1,50 @@
+{
+    "DEMSettings": {
+        "adjust_terrain_to_ground_level": true,
+        "multiplier": 1,
+        "minimum_height_scale": 255,
+        "plateau": 1,
+        "ceiling": 0,
+        "water_depth": 1,
+        "blur_radius": 3,
+        "add_foundations": false
+    },
+    "BackgroundSettings": {
+        "generate_background": true,
+        "generate_water": true,
+        "water_blurriness": 0,
+        "remove_center": true,
+        "flatten_roads": false,
+        "flatten_water": false
+    },
+    "GRLESettings": {
+        "farmland_margin": 0,
+        "add_farmyards": false,
+        "base_price": 60000,
+        "price_scale": 100,
+        "add_grass": true,
+        "base_grass": "smallDenseMix",
+        "random_plants": true,
+        "fill_empty_farmlands": true
+    },
+    "I3DSettings": {
+        "add_trees": true,
+        "forest_density": 40,
+        "tree_limit": 0,
+        "trees_relative_shift": 20,
+        "spline_density": 2,
+        "add_reversed_splines": true,
+        "field_splines": true
+    },
+    "TextureSettings": {
+        "dissolve": false,
+        "fields_padding": 0,
+        "skip_drains": false,
+        "use_cache": true,
+        "use_precise_tags": false
+    },
+    "SatelliteSettings": {
+        "download_images": true,
+        "zoom_level": 16
+    }
+}

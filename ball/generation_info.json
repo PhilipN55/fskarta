@@ -1,0 +1,131 @@
+{
+    "Texture": {
+        "coordinates": [
+            59.92340953894306,
+            17.519588470458988
+        ],
+        "bbox": [
+            59.94182761941396,
+            59.90499145847217,
+            17.556339573373705,
+            17.48283736754427
+        ],
+        "map_size": 4096,
+        "rotation": 0,
+        "minimum_x": 17.48283736754427,
+        "minimum_y": 59.90499145847217,
+        "maximum_x": 17.556339573373705,
+        "maximum_y": 59.94182761941396
+    },
+    "Background": {
+        "center_latitude": 59.92340953894306,
+        "center_longitude": 17.519588470458988,
+        "epsg3857_string": "1942089.439314086,1958453.895564316,8374527.882217126,8390892.346317116 [EPSG:3857]",
+        "epsg3857_string_with_margin": "1941589,1958953,8374027,8391392 [EPSG:3857]",
+        "height": 8192,
+        "width": 8192,
+        "north": 59.96024569988485,
+        "south": 59.88657337800127,
+        "east": 17.593090676288423,
+        "west": 17.446086264629553,
+        "DEM": {
+            "original": {
+                "min": 0.0,
+                "max": 90.4024887084961,
+                "deviation": 90.4024887084961,
+                "dtype": "float32",
+                "shape": "(3778, 7538)"
+            },
+            "multiplied": {
+                "min": 0.0,
+                "max": 90.36567687988281,
+                "deviation": 90.36567687988281,
+                "dtype": "float32",
+                "shape": "(8192, 8192)"
+            },
+            "raised_lowered": {
+                "min": 2.0,
+                "max": 92.36567687988281,
+                "deviation": 90.36567687988281,
+                "dtype": "float32",
+                "shape": "(8192, 8192)"
+            },
+            "height_scale": {
+                "height_scale_from_settings": 255,
+                "adjusted_height_scale": 255,
+                "mesh_z_scaling_factor": 257.0,
+                "height_scale_multiplier": 1.0
+            },
+            "normalized": {
+                "min": 514.0,
+                "max": 23737.0,
+                "deviation": 23223.0,
+                "dtype": "uint16",
+                "shape": "(8192, 8192)"
+            }
+        },
+        "Mesh": [
+            {
+                "name": "FULL",
+                "x_size": 8192.0,
+                "y_size": 8192.0,
+                "z_size": 180.5914,
+                "x_center": -11.5748,
+                "y_center": 1.7541,
+                "z_center": -73.6478
+            },
+            {
+                "name": "plane_water",
+                "x_size": 8184.0,
+                "y_size": 8184.0,
+                "z_size": 0.0,
+                "x_center": 4255.5118,
+                "y_center": -4101.895,
+                "z_center": -0.0
+            },
+            {
+                "name": "elevated_water",
+                "x_size": 8184.0,
+                "y_size": 8184.0,
+                "z_size": 48.6148,
+                "x_center": 4247.0383,
+                "y_center": -4090.3297,
+                "z_center": -33.7169
+            }
+        ]
+    },
+    "GRLE": {},
+    "I3d": {
+        "Forests": {
+            "available_tree_count": 753553,
+            "step_by_limit": 1,
+            "tree_count": 18839,
+            "tree_limit": 0,
+            "initial_step": 40,
+            "actual_step": 40,
+            "shift": 8.0
+        },
+        "Fields": {
+            "added_fields": 32,
+            "skipped_fields": 4,
+            "skipped_field_ids": []
+        }
+    },
+    "Config": {
+        "Overview": {
+            "epsg3857_string": "1942089.439314086,1958453.895564316,8374527.882217126,8390892.346317116 [EPSG:3857]",
+            "epsg3857_string_with_margin": "1941589,1958953,8374027,8391392 [EPSG:3857]",
+            "south": 59.96024569988485,
+            "west": 59.88657337800127,
+            "north": 17.593090676288423,
+            "east": 17.446086264629553,
+            "height": 8192,
+            "width": 8192
+        },
+        "Fog": {
+            "minimum_height": 31,
+            "maximum_height": 84
+        }
+    },
+    "Satellite": {}
+}
